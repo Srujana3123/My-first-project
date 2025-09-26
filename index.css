@@ -1,0 +1,110 @@
+
+#bodybg{
+  background-color: lightsteelblue;
+  
+}
+#navlink:hover{
+  font-size:23px; 
+  color:blue;
+  text-decoration: underline;
+}
+.womens{
+  background-image: url("../public/images/clothes.jpg");
+    height: 400px;
+   
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+}
+.mens{
+  background-image: url("../public/images/mens.avif");
+    height: 400px;
+    color:white;
+   
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+}
+.electronics{
+  background-image: url("../public/images/electronics.jpg");
+    height: 400px;
+   
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+
+
+}
+.jewelery{
+  background-image: url("../public/images/jewel.webp");
+    height: 400px;
+    padding-left: 10px;   
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+
+
+}
+.catlink:hover{
+  
+  font-weight:bold;
+  text-decoration: underline;
+  
+
+}
+.left-column {
+  width: 30%;
+  background: #f4f4f4;
+  padding: 20px;
+}
+.right-column {
+  width: 70%;
+  padding: 20px;
+}
+.link {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: blue;
+  text-decoration: underline;
+}
+.count{
+  position: absolute;
+
+  position: 'absolute';
+  top: '-5px';
+  right: '-5px';
+  background-Color: 'red';
+  border-Radius: '50%';
+  padding: '2px 5px';
+  font-Size: '12px';
+  z-index:10;
+}
